@@ -3,9 +3,9 @@
 A bold, editorial **landing page for a creative design agency**, built as a portfolio
 piece to show off type-driven layout and scroll-based motion.
 
-🔗 **[Live demo →](https://noir-studio-2lnk3tk8e-hazard-team.vercel.app)**
+🔗 **[Live demo →](https://noir-studio-brown.vercel.app)**
 
-![NOIR Studio preview](https://image.thum.io/get/width/1200/https://noir-studio-2lnk3tk8e-hazard-team.vercel.app)
+![NOIR Studio preview](https://image.thum.io/get/width/1200/https://noir-studio-brown.vercel.app)
 
 ## The brief
 A creative agency needs a site with a "wow" factor — oversized typography, a dark,
